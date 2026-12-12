@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>780</width><height>600</height></rect></property>
+  <property name="windowTitle"><string>Bank Customer Accounts</string></property>
+  <widget class="QWidget" name="centralWidget">
+   <layout class="QVBoxLayout" name="mainLayout">
+    <item>
+     <widget class="QGroupBox" name="createGroup">
+      <property name="title"><string>Open a new account</string></property>
+      <layout class="QHBoxLayout" name="createLayout">
+       <item><widget class="QLabel" name="nameLabel"><property name="text"><string>Name</string></property></widget></item>
+       <item><widget class="QLineEdit" name="nameInput"><property name="placeholderText"><string>Customer name</string></property></widget></item>
+       <item><widget class="QLabel" name="typeLabel"><property name="text"><string>Type</string></property></widget></item>
+       <item><widget class="QComboBox" name="typeCombo"/></item>
+       <item><widget class="QLabel" name="openingLabel"><property name="text"><string>Opening balance ($)</string></property></widget></item>
+       <item><widget class="QLineEdit" name="openingInput"><property name="placeholderText"><string>0.00</string></property></widget></item>
+       <item><widget class="QPushButton" name="createButton"><property name="text"><string>Open account</string></property></widget></item>
+      </layout>
+     </widget>
+    </item>
+    <item>
+     <widget class="QTableWidget" name="accountsTable">
+      <property name="editTriggers"><set>QAbstractItemView::NoEditTriggers</set></property>
+      <property name="selectionBehavior"><enum>QAbstractItemView::SelectRows</enum></property>
+      <property name="selectionMode"><enum>QAbstractItemView::SingleSelection</enum></property>
+      <property name="alternatingRowColors"><bool>true</bool></property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QGroupBox" name="transactionGroup">
+      <property name="title"><string>Transactions for the selected account</string></property>
+      <layout class="QHBoxLayout" name="transactionLayout">
+       <item><widget class="QLabel" name="amountLabel"><property name="text"><string>Amount ($)</string></property></widget></item>
+       <item><widget class="QLineEdit" name="amountInput"><property name="placeholderText"><string>25.50</string></property></widget></item>
+       <item><widget class="QPushButton" name="depositButton"><property name="text"><string>Deposit</string></property></widget></item>
+       <item><widget class="QPushButton" name="withdrawButton"><property name="text"><string>Withdraw</string></property></widget></item>
+       <item><widget class="QPushButton" name="deleteButton"><property name="text"><string>Close account</string></property></widget></item>
+      </layout>
+     </widget>
+    </item>
+    <item><widget class="QLabel" name="totalLabel"><property name="text"><string>Total at the bank: $0.00</string></property></widget></item>
+    <item><widget class="QLabel" name="statusLabel"><property name="text"><string/></property></widget></item>
+   </layout>
+  </widget>
+ </widget>
+</ui>
